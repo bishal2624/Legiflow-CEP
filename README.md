@@ -57,7 +57,8 @@ Legal documents are often difficult to understand due to complex terminology and
 <h2>📷 Preview</h2>
 
 <div align="center">
-  <img src="screenshots/login.png" width="80%" alt="Legiflow Login Page"/>
+  <img src="<img width="1863" height="853" alt="Screenshot 2026-12-02 012233" src="https://github.com/user-attachments/assets/906f4e59-da6e-4e44-a2b9-cb2c4f165328" />
+" width="80%" alt="Legiflow Login Page"/>
   <br/><br/>
 
   <img src="screenshots/sample agreements.png" width="80%" alt="Sample Agreements"/>
